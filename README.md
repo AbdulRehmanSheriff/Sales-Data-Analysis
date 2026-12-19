@@ -76,3 +76,33 @@ Abdul Rehman Sheriff
 
 Integrated M.Tech – Software Engineering
 Vellore Institute of Technology (VIT)
+
+
+
+# Power BI Sales Dashboard
+
+## Dashboard Overview
+Interactive sales analytics dashboard built using Microsoft Power BI.
+
+## Key Performance Indicators
+- Total Sales
+- Total Profit
+- Total Orders
+- Average Order Value
+- Profit Margin
+
+## Dashboard Analysis
+- Sales by Category
+- Profit by Region
+- Monthly Sales Trends
+- Top 10 Products
+- Customer Segment Analysis
+
+## Tools Used
+- Microsoft Power BI
+- Power Query
+- DAX
+- Sample Superstore Dataset
+
+## Note
+The original Power BI dashboard was created during the project. The PBIX source file is currently unavailable and is not included in this repository.
